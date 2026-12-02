@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Email Spam Shield",
+  "version": "1.0.0",
+  "description": "Classifies open Gmail messages as Spam or Not Spam, entirely on-device.",
+  "permissions": [],
+  "host_permissions": ["https://mail.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["stemmer.js", "model_runner.js", "content.js"],
+      "web_accessible_resources": []
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["model.json"],
+      "matches": ["https://mail.google.com/*"]
+    }
+  ],
+  "icons": {
+    "128": "icon128.png"
+  }
+}
