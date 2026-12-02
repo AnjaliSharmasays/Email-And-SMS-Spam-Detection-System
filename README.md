@@ -8,7 +8,7 @@ Built with **TF-IDF + Multinomial Naive Bayes**, served through an interactive *
 
 ---
 
-## ✨ Features
+## Features
 
 - **Instant classification** — paste any message and get a Spam / Not Spam verdict with a confidence score
 - **Explainable predictions** — instead of a black-box output, the app shows:
@@ -20,7 +20,7 @@ Built with **TF-IDF + Multinomial Naive Bayes**, served through an interactive *
 
 ---
 
-## 🧠 How it works
+## How it works
 
 1. **Text preprocessing** — lowercase → tokenize → remove stopwords & punctuation → stem each word to its root form (e.g. "winning" → "win")
 2. **Vectorization** — the cleaned text is converted into numerical features using a **TF-IDF vectorizer** (top 3,000 features)
@@ -53,7 +53,7 @@ Trained and evaluated on a cleaned, deduplicated, and category-diversified versi
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
 **Flagging a prize scam:**
 ![Prize scam example](app_images/02_example_mail_prize_scam.png)
@@ -70,11 +70,11 @@ Trained and evaluated on a cleaned, deduplicated, and category-diversified versi
 
 ```
 Email-sms-spam-classifier/
-├── app_images/                        # Screenshots used in this README
-│   ├── 01_app_interface.png
-│   ├── 02_example_mail_prize_scam.png
-│   ├── 03_nonspam_email.png
-│   └── 04_spam_email.png
+                  
+├── 01_app_interface.png             # Screenshots used in this README
+├── 02_example_mail_prize_scam.png
+├── 03_nonspam_email.png
+└── 04_spam_email.png
 ├── app.py                             # Streamlit web app
 ├── EMAIL-SMS-SPAM-DETECTION.ipynb     # Full ML pipeline: EDA, preprocessing, model comparison
 ├── model.pkl                          # Trained Multinomial Naive Bayes model
