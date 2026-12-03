@@ -53,9 +53,9 @@ Trained and evaluated on a cleaned, deduplicated, and category-diversified versi
 
 ---
 
-**Screenshots**
+## Screenshots
 
-#Flagging a prize scam:
+**Flagging a prize scam:**
 
 ![Prize scam example](02_example_mail_prize_scam.png)
 
