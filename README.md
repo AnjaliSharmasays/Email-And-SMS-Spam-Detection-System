@@ -4,7 +4,7 @@ A machine learning web app that classifies SMS and email text as **Spam** or **N
 
 Built with **TF-IDF + Multinomial Naive Bayes**, served through an interactive **Streamlit** interface.
 
-![App interface](app_images/01_app_interface.png)
+![App interface](01_app_interface.png)
 
 ---
 
@@ -56,13 +56,13 @@ Trained and evaluated on a cleaned, deduplicated, and category-diversified versi
 ## Screenshots
 
 **Flagging a prize scam:**
-![Prize scam example](app_images/02_example_mail_prize_scam.png)
+![Prize scam example](02_example_mail_prize_scam.png)
 
 **Correctly identifying a legitimate email:**
-![Non-spam email example](app_images/03_nonspam_email.png)
+![Non-spam email example](03_nonspam_email.png)
 
 **Flagging a phishing/security-alert scam email:**
-![Spam email example](app_images/04_spam_email.png)
+![Spam email example](04_spam_email.png)
 
 ---
 
@@ -118,7 +118,7 @@ On first run, the app automatically downloads the required NLTK data (`punkt`, `
 
 ---
 
-## 📓 Notebook contents
+## Notebook contents
 
 `EMAIL-SMS-SPAM-DETECTION.ipynb` walks through the full pipeline:
 1. Data cleaning (deduplication, column cleanup, label encoding)
@@ -131,7 +131,7 @@ On first run, the app automatically downloads the required NLTK data (`punkt`, `
 
 ---
 
-## 📌 Notes
+## Notes
 
 - This is trained on English-language SMS/email text; performance on other languages isn't evaluated.
 - The explanation feature relies on Naive Bayes' `feature_log_prob_` attribute, so it's specific to this model family.
