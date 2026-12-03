@@ -53,16 +53,18 @@ Trained and evaluated on a cleaned, deduplicated, and category-diversified versi
 
 ---
 
-## Screenshots
+**Screenshots**
 
 #Flagging a prize scam:
 
 ![Prize scam example](02_example_mail_prize_scam.png)
 
 **Correctly identifying a legitimate email:**
+
 ![Non-spam email example](03_nonspam_email.png)
 
 **Flagging a phishing/security-alert scam email:**
+
 ![Spam email example](04_spam_email.png)
 
 ---
